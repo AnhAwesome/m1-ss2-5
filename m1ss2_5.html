@@ -42,5 +42,61 @@
             </tbody>
         </table>
         </center>
+        <h1>Booking Form</h1>
+        <form action="https://www.baitapbooking.com" method="post">
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" >
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email">
+            <br>
+            <label for="phone">Phone:</label>
+            <input type="tel" name="phone" id="phone" pattern="[0-9]{3}-[0-9]{4}-[0-9]{3}">
+            <br>
+            <label for="date">Date:</label>
+            <input type="date" name="date" id="date">
+            <br>
+            <label for="time">Time:</label>
+            <input type="time" name="time" id="time">
+            <br>
+            <label for="amount">Number of Guests:</label>
+            <input type="number" name="amount" id="amount">
+            <br>
+            <button>Submit</button>
+        </form>
+        <h1>Car Purchase Form</h1>
+        <form action="https://www.baitapcarpurchase.com" method="post">
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name">
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email">
+            <br>
+            <label for="phone">Phone:</label>
+            <input type="tel" name="phone" id="phone" pattern="[0-9]{3}-[0-9]{4}-[0-9]{3}">
+            <br>
+            <label for="car">Choose a Car:</label>
+            <select name="car" id="car">
+                <option value="model 1">Model 1</option>
+                <option value="model 2">Model 2</option>
+                <option value="model 3">Model 3</option>
+            </select>
+            <br>
+            <label for="color">Choose a Color:</label>
+            <select name="color" id="color">
+                <option value="red">Red</option>
+                <option value="black">Black</option>
+                <option value="white">White</option>
+                <option value="blue">Blue</option>
+            </select>
+            <br>
+            <label for="quantity">Quantity:</label>
+            <input type="number" name="quantity" id="quantity">
+            <br>
+            <label for="date">Delivery Date:</label>
+            <input type="date" name="date" id="date">
+            <br>
+            <button>Submit</button>
+        </form>
 </body>
 </html>
